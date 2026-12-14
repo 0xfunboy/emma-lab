@@ -37,13 +37,15 @@
 
 ## 📢 What Is This Project? (Warning: 100% Pure Parody & Fun)
 
-**Emma-6 Lab** is an independent, open-source parody and technical research sandbox built by [@0xfunboy](https://x.com/funB0Tnft). 
+**Emma-6 Lab** is an independent, open-source experiment by [@0xfunboy](https://x.com/funB0Tnft) built around [egomnia’s Emma-6](https://huggingface.co/egomnia/emma-6), a 1.55B-parameter Italian language model.
+
+The lab starts where the downloaded weights end. The [FastAPI server](server.py) runs inference with ONNX Runtime and CUDA, and the [browser renderer](frontend/static/js/chat_renderer.js) reconstructs Markdown as tokens arrive. You can compare the raw output with the rendered reply to see whether a strange line break came from the model or the interface.
 
 What happens when you take an open-source Italian 1.55-billion parameter Large Language Model heralded as a triumph of "technological sovereignty", deploy it on a high-end liquid-cooled bare-metal rig equipped with an **NVIDIA GeForce RTX 3090 24GB VRAM** and **128GB of RAM**, and set it free?
 
 ### 🪨 The Harsh Reality: The AI is Dumb as a Rock
 
-Let’s be completely honest: **this AI is certified single-digit IQ**. 
+The IQ jokes are part of the parody. Emma has yet to sit for an exam.
 
 Despite boasting modern transformer buzzwords (Decoder-only, Grouped Query Attention 4:1, RMSNorm, SwiGLU, Rotary Embeddings), running inference on Emma-6 in the wild reveals a model that is:
 - **Prone to catastrophic hallucinations**: Ask it for historical facts, and it will confidently invent alternate dimensions.
@@ -56,7 +58,7 @@ Yet, we deployed it anyway — completely unchained, with real-time telemetry, z
 
 ## 🏆 Unscientific Benchmark Comparison
 
-How does **Emma-6** stack up against today's leading frontier AI systems and ordinary household objects?
+How does **Emma-6** stack up against a toaster? The IQ scores, comparison figures and hallucination rates below are fictional. For actual inference experiments, see the [test script](test_infer.py).
 
 | Model / Entity | Parameters | Reasoning IQ | Hallucination Rate | Speaks Italian? | Cost |
 |---|:---:|:---:|:---:|:---:|:---:|
